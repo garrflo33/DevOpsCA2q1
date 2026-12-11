@@ -1,3 +1,4 @@
+I was on the wrong branch i fixed it just switch to main instead of master on the account
     1  cd v1-2/
     2  clear
     3  git clone git@github.com:garrflo33/devsopsProj.git
